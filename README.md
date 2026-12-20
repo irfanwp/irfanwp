@@ -14,8 +14,8 @@ of shipping production PHP, WordPress and WooCommerce software.
 
 | Project | What it is |
 |---|---|
-| [**woocommerce-mcp-server**](https://github.com/irfanwp/woocommerce-mcp-server) | An MCP server that lets Claude and other AI assistants read a WooCommerce store safely: read-only, customer data masked, and tested end to end against a real store on every commit. |
 | [**helpdesk-agent**](https://github.com/irfanwp/helpdesk-agent) | A LangGraph helpdesk assistant that answers from help articles with citations and hands off to a human through a ticket when it isn't sure. BM25 search, guardrails in code, FastAPI, and an answer-quality eval that runs on every commit. |
+| [**woocommerce-mcp-server**](https://github.com/irfanwp/woocommerce-mcp-server) | An MCP server that lets Claude and other AI assistants read a WooCommerce store safely: read-only, customer data masked, and tested end to end against a real store on every commit. |
 
 #### Tech I work with
 
