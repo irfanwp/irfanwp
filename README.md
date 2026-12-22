@@ -1,6 +1,6 @@
 ### Hi, I'm Irfan 👋
 
-**Technical Lead – AI Engineer.** I build AI agents that run real business operations, on top of 12+ years
+**Technical Lead.** I build AI agents that run real business operations, on top of 12+ years
 of shipping production PHP, WordPress and WooCommerce software.
 
 - 🤖 I design multi-agent systems with **LangGraph**: support triage, browser-based QA, merchandising and
@@ -8,7 +8,7 @@ of shipping production PHP, WordPress and WooCommerce software.
 - 🛡️ I put safety controls **in code, not in the prompt**: allowlisted actions, limits, redaction, audit logs
   and rollback.
 - 🛒 I know e-commerce end to end: WooCommerce internals, REST APIs, inventory, shipping and ERP integrations.
-- 🌍 Based in Kerala, India. Open to remote roles in AI engineering.
+- 🌍 Based in Kerala, India.
 
 #### Open-source projects
 
